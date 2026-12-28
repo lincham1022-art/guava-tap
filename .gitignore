@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+texture_cache.json
+measurements/
+measurements_*/
+sample/
+tap_results/

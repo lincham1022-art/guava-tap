@@ -1,0 +1,7 @@
+pyserial
+numpy
+scipy
+matplotlib
+soundfile
+noisereduce
+pillow
