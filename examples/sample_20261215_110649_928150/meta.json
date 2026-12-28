@@ -1,0 +1,66 @@
+{
+  "fruit_id": "CTRL17",
+  "support": "table",
+  "tap_method": "knuckle_back",
+  "note": "fruit_main",
+  "saved_at": "2026-12-15T11:06:49",
+  "sample_rate": 16000,
+  "audio_seconds": 3.002,
+  "trigger": "audio",
+  "quality_pass": true,
+  "quality_reasons": [],
+  "n_kept": 5,
+  "n_noise": 0,
+  "peak_median": 0.05045,
+  "peak_cv": 24.7,
+  "c30_median": 572.5,
+  "c30_cv": 5.0,
+  "ref_peak": null,
+  "taps": [
+    {
+      "t_s": 0.8007,
+      "peak": 0.07315,
+      "local_snr": 346.4,
+      "tail_ratio": 0.1789,
+      "c30": 627.1,
+      "kept": 1,
+      "reason": ""
+    },
+    {
+      "t_s": 1.0461,
+      "peak": 0.03937,
+      "local_snr": 160.9,
+      "tail_ratio": 0.1666,
+      "c30": 551.5,
+      "kept": 1,
+      "reason": ""
+    },
+    {
+      "t_s": 1.2805,
+      "peak": 0.04448,
+      "local_snr": 169.2,
+      "tail_ratio": 0.1628,
+      "c30": 564.7,
+      "kept": 1,
+      "reason": ""
+    },
+    {
+      "t_s": 1.5203,
+      "peak": 0.05045,
+      "local_snr": 196.7,
+      "tail_ratio": 0.1512,
+      "c30": 572.5,
+      "kept": 1,
+      "reason": ""
+    },
+    {
+      "t_s": 1.7544,
+      "peak": 0.05605,
+      "local_snr": 247.2,
+      "tail_ratio": 0.1473,
+      "c30": 585.6,
+      "kept": 1,
+      "reason": ""
+    }
+  ]
+}
